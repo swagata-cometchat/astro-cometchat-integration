@@ -1,0 +1,17 @@
+---
+import OneToOneChat from "../components/OneToOneChat.jsx";
+import "../styles/globals.css";        // your existing base CSS (optional, recommended)
+import "../styles/one-to-one.css";     // the file from this setup
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>One-to-One Chat</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  </head>
+  <body>
+    <!-- client-only island; CometChat needs browser APIs -->
+    <OneToOneChat client:only="react" />
+  </body>
+</html>

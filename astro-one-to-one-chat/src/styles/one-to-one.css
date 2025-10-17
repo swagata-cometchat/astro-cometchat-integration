@@ -1,0 +1,39 @@
+/* Fill screen and reset */
+html, body { height: 100%; }
+body { margin: 0; }
+
+/* Full-height column: header + list + composer */
+.cc-one-to-one {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 0; /* critical for scrolling */
+}
+
+/* Slot that holds the message list and scrolls */
+.cc-one-to-one__list-slot {
+  flex: 1;
+  min-height: 0;
+  display: flex;     /* let inner list stretch */
+  overflow: hidden;  /* inner list manages its own scrollbar */
+}
+
+/* stretch the UI Kit list */
+.cc-one-to-one__list-slot > * {
+  flex: 1;
+  min-height: 0;
+}
+
+/* Optional: square composer corners */
+.cometchat .cometchat-message-composer { border-radius: 0; }
+
+/* Empty state */
+.cc-one-to-one__empty {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  color: var(--cometchat-text-color-secondary, #727272);
+  background: #fff;
+  font: var(--cometchat-font-body-regular, 400 14px Roboto, system-ui, sans-serif);
+}

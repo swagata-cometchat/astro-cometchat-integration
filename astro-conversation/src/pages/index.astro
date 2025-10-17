@@ -1,0 +1,15 @@
+---
+import ChatApp from "../components/ChatApp.jsx";
+import "../styles/globals.css";
+import "../styles/cometchat-layout.css";
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>CometChat + Astro</title>
+  </head>
+  <body>
+    <ChatApp client:only="react" />
+  </body>
+</html>

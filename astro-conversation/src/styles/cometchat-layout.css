@@ -1,0 +1,65 @@
+/* ===== App/page basics (safe even if you also keep globals.css) ===== */
+html, body {
+    height: 100%;
+  }
+  body {
+    margin: 0;
+  }
+  
+  /* ===== Two-panel layout ===== */
+  .conversations-with-messages {
+    display: flex;
+    height: 100vh;   
+    width: 100%;
+  }
+  
+  /* Left sidebar (Conversations) */
+  .conversations-wrapper {
+    width: 420px;                   
+    height: 100%;
+    border-right: 1px solid #e8e8e8;
+    overflow: hidden;               
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* In case UI Kit mounts a .cometchat root here */
+  .conversations-wrapper > .cometchat {
+    overflow: hidden;
+  }
+  
+  /* Right pane (Header + List + Composer) */
+  .messages-wrapper {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;                  
+  }
+  
+  /* Middle slot that holds the message list and scrolls */
+  .message-list-slot {
+    flex: 1;                        
+    min-height: 0;                  
+    display: flex;                  
+    overflow: hidden;               
+  }
+  
+  /* Let the UI Kit message list stretch to fill the slot */
+  .message-list-slot > * {
+    flex: 1;
+    min-height: 0;
+  }
+  
+  /* Optional polish */
+  .cometchat .cometchat-message-composer { border-radius: 0; }
+  
+  .empty-conversation {
+    flex: 1;
+    display: grid;
+    place-items: center;
+    background: #fff;
+    color: var(--cometchat-text-color-secondary, #727272);
+    font: var(--cometchat-font-body-regular, 400 14px Roboto, system-ui, sans-serif);
+  }
+  

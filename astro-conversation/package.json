@@ -1,0 +1,17 @@
+{
+  "name": "react-ui-kit-astro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/react": "^3",
+    "@cometchat/chat-uikit-react": "^5",
+    "astro": "^4",
+    "react": "^18",
+    "react-dom": "^18"
+  }
+}
